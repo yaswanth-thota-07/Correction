@@ -1033,4 +1033,3 @@ workers' consent when no one tapped the plan.
 | Dashboard · phones | [web/src/](../web/src/) (1,759, React) · [mobile/…/eyes/](../mobile/app/src/main/java/com/amber/eyes/) (898, Kotlin) |
 | Site Maps | [src/sitemap/](../src/sitemap/) (2,494 Python + 2,594 JavaScript for the 2D/3D viewer): compiler, store, Site Memory sync, photos, walls, setup, API |
 
-**Team** (Student division): **Gurnoor Singh**, B.Tech CSE, IIT Ropar · **Parv Singla**, B.Tech AI, IIT Ropar

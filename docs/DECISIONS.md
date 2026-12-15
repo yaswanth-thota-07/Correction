@@ -1,6 +1,6 @@
 # Decision log: what we found, why it mattered, what we changed
 
-_Site Memory for Amber · Kaya AI Grand Challenge, Track 02 (Contextual Intelligence) · Gurnoor Singh and Parv Singla, IIT Ropar._
+_Site Memory for Amber · Kaya AI Grand Challenge, Track 02 (Contextual Intelligence) ·
 
 This file covers every product decision we made, from the first commit (Nov 28, 2026) through the panel-review fixes,
 the procurement-context gaps (Dec 5–6), and Amber's side, the red team, site watch and the freeze run (Dec 6).

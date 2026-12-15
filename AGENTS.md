@@ -12,8 +12,7 @@ NUMBERS.md ever disagree, NUMBERS.md is right and this file is out of date.
 
 ## What this is, in one paragraph
 
-**Site Memory for Amber** is an entry in the Kaya AI Grand Challenge (Track 02, Contextual Intelligence) by Gurnoor
-Singh and Parv Singla (IIT Ropar). It captures the decisions made on a construction site (voice memos, photos, typed
+**Site Memory for Amber** is an entry in the Kaya AI Grand Challenge (Track 02, Contextual Intelligence) It captures the decisions made on a construction site (voice memos, photos, typed
 notes and fixed CCTV), pins each one to the spot it is about, checks it against the spec, purchase orders, deliveries
 and schedule, and answers questions like *"why is this here?"* with its sources. The backend is Python (FastAPI,
 LangGraph and SQLite). Around it are a React dashboard, a 2D/3D "Ideal" site map, an Android capture app, and an

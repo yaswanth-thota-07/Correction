@@ -1,6 +1,5 @@
 # Final sprint: vision, decisions and build plan (Dec 2 – Dec 6, 2026)
 
-_Written 2026-12-01 from a planning discussion between Gurnoor and Claude. For Gurnoor and Parv._
 _Track 02 · Contextual Intelligence · Students division_
 
 > **How to read this file.** Every item has a status, and the difference matters:
