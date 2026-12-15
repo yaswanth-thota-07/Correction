@@ -1,0 +1,33 @@
+venv/
+.venv/
+.idea/
+data/
+**/results/*.jsonl
+**/results/*.csv
+__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/
+.coverage
+.cache/
+
+*.env
+
+# backend runtime
+backend/var/
+*.db
+*.db-wal
+*.db-shm
+
+# Site Maps runtime
+runtime/
+
+# web
+web/node_modules/
+
+submission/
+
+# Local agent settings (each person keeps their own; AGENTS.md is the shared one)
+.claude/
+CLAUDE.md
+CLAUDE.local.md
